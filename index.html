@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>钟翔 · 从画建筑图纸到新能源外贸，用代码和 AI 重启</title>
+  <meta name="description" content="39岁重庆前建筑设计师，经历实体创业后从零切入新能源外贸。用代码实时画图和视频，公开记录真实的行动、卡点与复盘。">
+  <link rel="icon" type="image/jpeg" href="./assets/img/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 顶部导航 -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="钟翔首页">
+        <img class="brand-avatar" src="./assets/img/avatar.jpg" alt="" width="28" height="28">
+        <span>钟翔</span>
+        <span class="brand-en">ZHONG XIANG</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="#about">我是谁</a></li>
+          <li><a href="#trade">新能源外贸</a></li>
+          <li><a href="#ai">AI 工作流</a></li>
+          <li><a href="#code-art">代码画布</a></li>
+          <li><a href="#principles">我的规矩</a></li>
+        </ul>
+      </nav>
+      <a class="nav-cta" href="#contact">
+        <span>联系我</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero 首屏 -->
+  <section class="hero" id="top">
+    <div class="halftone-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div>
+        <div class="crumb">
+          <span>CHONGQING</span>
+          <span class="sep">/</span>
+          <span>29°34′N 106°33′E</span>
+          <span class="sep">/</span>
+          <span class="hot">LIVING NOTEBOOK</span>
+        </div>
+        <p class="hero-kicker">ZHONG XIANG · PERSONAL SITE</p>
+        <h1 class="hero-title">
+          画了 15 年建筑，<br>
+          现在用 <span class="serif-accent">AI &amp; Code</span> 做外贸。
+        </h1>
+        <p class="hero-lead">
+          你好，我是钟翔，39 岁，在重庆。以前画高层住宅和商业建筑，后来开过半年老年俱乐部关了店。现在从零做两三轮车动力电池与新能源外贸——不装专家，这个网页里所有的插画和短片，都是我用代码实时画出来的。
+        </p>
+
+        <div class="hero-meta">
+          <div>
+            <span class="meta-label">当前主线</span>
+            <span class="meta-val">新能源动力系统外贸</span>
+          </div>
+          <div>
+            <span class="meta-label">效率杠杆</span>
+            <span class="meta-val">AI Agent + 代码画画</span>
+          </div>
+          <div>
+            <span class="meta-label">网页定位</span>
+            <span class="meta-val">真实行动者的公开档案</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#code-art">
+            <span>看代码画布 &amp; 导出视频</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <a class="btn-ghost" href="#about">先认识我这个人</a>
+        </div>
+      </div>
+
+      <!-- 右侧：微倾的实时代码画布卡 -->
+      <div class="hero-stage">
+        <div class="hero-card">
+          <div class="hero-canvas-wrap">
+            <canvas id="cv-hero" data-sketch="elevation" data-variant="hero" aria-label="代码实时绘制的高层建筑立面图，绘制完成后橙色电流沿结构线流动"></canvas>
+          </div>
+          <div class="hero-card-foot">
+            <span class="hero-card-note">FIG.00 · 点画面换一栋楼</span>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="regen" data-target="cv-hero">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                <span class="btn-label">换一栋</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-hero">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存图</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-hero" data-seconds="8">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 8s 视频</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 正文双栏：左侧吸顶目录 + 右侧长文与代码画布 -->
+  <div class="editorial-wrap" id="main">
+    <aside class="toc" aria-label="页面目录">
+      <p class="toc-title">INDEX · 目录</p>
+      <ol>
+        <li><a href="#about" class="active"><span class="num">01</span><span>我是谁</span></a></li>
+        <li><a href="#trade"><span class="num">02</span><span>新能源外贸</span></a></li>
+        <li><a href="#ai"><span class="num">03</span><span>会 AI 的外贸人</span></a></li>
+        <li><a href="#code-art"><span class="num">04</span><span>用代码画图和视频</span></a></li>
+        <li><a href="#principles"><span class="num">05</span><span>我的边界与规矩</span></a></li>
+        <li><a href="#contact"><span class="num">06</span><span>找到我</span></a></li>
+      </ol>
+      <div class="toc-badge">
+        <strong>LIVE CANVAS</strong>
+        本页 6 幅画面均由浏览器实时运算绘制，支持随时暂停、换版、导出 PNG 图片与 60fps 视频。
+      </div>
+    </aside>
+
+    <main class="article">
+      <!-- 01 我是谁 -->
+      <section id="about" class="reveal">
+        <span class="sec-num">01 / ABOUT</span>
+        <h2>不是逆袭导师，是一个 39 岁重新开始干活的人</h2>
+
+        <div class="profile-card">
+          <div class="profile-photo">
+            <img src="./assets/img/avatar.jpg" alt="钟翔个人头像" width="128" height="128">
+          </div>
+          <div class="profile-info">
+            <div class="profile-head">
+              <strong>钟翔</strong>
+              <span class="profile-en">ZHONG XIANG</span>
+              <span class="profile-loc">重庆 · 39岁</span>
+            </div>
+            <p class="profile-bio">
+              15 年建筑设计背景，正在用 AI 与工程化思维从零推进两三轮车动力电池与新能源外贸。公开记录真实进展，不包装，不画饼。
+            </p>
+            <div class="profile-tags">
+              <span class="chip">前建筑设计师</span>
+              <span class="chip">新能源外贸</span>
+              <span class="chip">AI 工作流</span>
+            </div>
+          </div>
+        </div>
+
+        <p>
+          我以前干了 15 年建筑设计，高层住宅、商业、小区景观都画过。离开那个行业原因很实在：行业往下走，加上长期熬夜加班，身体扛不住了。
+        </p>
+        <p>
+          辞职后开过一家加盟的老年俱乐部，撑了大概 6 个月关了。复盘下来，不是不够努力，而是固定成本太高，加上我不愿意违背良心去向老人推销他们并不需要的东西。这段经历让我学会一件事：<em class="hl">先验证真实需求和回款，再谈投入和规模</em>。
+        </p>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-year">过去 15 年</div>
+            <div>
+              <h3>建筑设计师 · 重庆</h3>
+              <p>长期在图纸、规范、甲方沟通和施工落地之间打交道。留给我的不是“艺术家光环”，而是抠细节、对参数、把复杂东西讲清楚的习惯。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">一次实体试错</div>
+            <div>
+              <h3>老年俱乐部 · 6 个月关店</h3>
+              <p>交了很贵的一笔学费。最不甘心的是失败，最踏实的是从头到尾没有骗过一位老人。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">现在 · 2026</div>
+            <div>
+              <h3>新能源外贸 + AI 工作流</h3>
+              <p>跟着有二十年经验的外贸朋友切入动力电池与新能源外贸，用 AI 补齐英文资料、调研和内容表达，一步一步攒自己的稳定客户。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 代码画布 01：山城重庆 -->
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <div class="sketch-title">
+              <span class="sketch-id">SKETCH 01</span>
+              <span class="sketch-name">山城 · 重庆的起伏</span>
+            </div>
+            <span class="sketch-sub">分形噪声（FBM）实时生成的山脊线</span>
+          </div>
+          <div class="sketch-frame">
+            <canvas id="cv-ridges" data-sketch="ridges" aria-label="代码噪声生成的重庆山脊线动态画面"></canvas>
+          </div>
+          <div class="sketch-bar">
+            <p class="sketch-caption">每换一版都会用新种子重新长出山脊，橙色那条是正在走的路。</p>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="toggle" data-target="cv-ridges" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+                <span class="btn-label">暂停</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="regen" data-target="cv-ridges">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                <span class="btn-label">换一版</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-ridges">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存 PNG</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-ridges" data-seconds="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 6s</span>
+              </button>
+            </div>
+          </div>
+        </figure>
+      </section>
+
+      <!-- 02 新能源外贸 -->
+      <section id="trade" class="reveal">
+        <span class="sec-num">02 / NEW ENERGY TRADE</span>
+        <h2>主业是新能源外贸：把中国动力系统卖到海外</h2>
+        <p>
+          我不想把自己包装成“AI 创业者”。对我来说，<em class="hl">新能源外贸才是真正要扎下去的主业</em>。第一阶段聚焦两轮车、三轮车的动力系统：锂电池包、电机、电控和后桥；等这部分跑出稳定客户与现金流后，再推进第二阶段的光伏与储能方案。
+        </p>
+        <p>
+          实际跑下来才发现，海外整车厂采购最怕的不是价格差几块钱，而是<em class="hl">样品发过去了才发现接口对不上</em>。比如通讯协议到底是 CAN 还是“一线通”（SIF）、端子规格有没有统一、防水等级和高温验证有没有书面依据——这些正是我以前画建筑施工图时最习惯死磕的地方。
+        </p>
+
+        <!-- 代码画布 02：76.8V 串联电芯 -->
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <div class="sketch-title">
+              <span class="sketch-id">SKETCH 02</span>
+              <span class="sketch-name">76.8V · 24 颗磷酸铁锂电芯串联</span>
+            </div>
+            <span class="sketch-sub">3.2V × 24S 蛇形汇流排与电量波动示意</span>
+          </div>
+          <div class="sketch-frame">
+            <canvas id="cv-cells" data-sketch="cells" aria-label="24颗3.2V磷酸铁锂电芯串联成76.8V动力电池包的动态示意图"></canvas>
+          </div>
+          <div class="sketch-bar">
+            <p class="sketch-caption">画面中的 SOC 为代码演示数据，用于直观讲清两三轮车高压电池包的串联结构。</p>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="toggle" data-target="cv-cells" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+                <span class="btn-label">暂停</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-cells">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存 PNG</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-cells" data-seconds="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 6s</span>
+              </button>
+            </div>
+          </div>
+        </figure>
+
+        <h3>从重庆出发的市场路线</h3>
+        <p>
+          当前首要突破市场是<strong>巴基斯坦</strong>（依托合作伙伴积累多年的整车厂客户关系），同时保留<strong>印尼雅加达</strong>作为后续推进市场（当地有亲友的在地传播与企业资源）。不贪多，先啃下真实样品、规格核对、测试和第一批复购订单。
+        </p>
+
+        <!-- 代码画布 03：航线 -->
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <div class="sketch-title">
+              <span class="sketch-id">SKETCH 03</span>
+              <span class="sketch-name">航线 · 重庆 → 卡拉奇 / 拉合尔 / 雅加达</span>
+            </div>
+            <span class="sketch-sub">经纬点阵 + 大圆距离实时计算</span>
+          </div>
+          <div class="sketch-frame">
+            <canvas id="cv-routes" data-sketch="routes" aria-label="从重庆出发到卡拉奇、拉合尔、雅加达的经纬点阵与航线动画"></canvas>
+          </div>
+          <div class="sketch-bar">
+            <p class="sketch-caption">每条线的公里数由 Haversine 大圆公式现场算出来，橙色小方块是跑在路上的货柜。</p>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="toggle" data-target="cv-routes" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+                <span class="btn-label">暂停</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="regen" data-target="cv-routes">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                <span class="btn-label">重播</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-routes">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存 PNG</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-routes" data-seconds="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 6s</span>
+              </button>
+            </div>
+          </div>
+        </figure>
+      </section>
+
+      <!-- 03 会 AI 的外贸人 -->
+      <section id="ai" class="reveal">
+        <span class="sec-num">03 / AI WORKFLOW</span>
+        <h2>我希望被记住为“会 AI 的外贸人”</h2>
+        <p>
+          以前遇到不会的东西——不懂海外平台、英文规格书看着头大、不知道怎么剪视频——我大概会说“等准备好了再开始”。研究 AI 之后，它没有让我突然变厉害，也不会替我成交，但它给了我一个入口：<em class="hl">不会的东西，能先问一句、先查一步、先做出一版，而不是一上来就放弃</em>。
+        </p>
+        <p>
+          现在我用 Obsidian 建了自己的第二大脑和外贸资料库，再配合一组分工明确的“数字员工”来打下手。我给自己定了一条硬规则：所有 AI 投入必须回答至少一个问题——能不能帮我<span class="chip">找客户</span>、<span class="chip">提效率</span>，或者<span class="chip">产生收入</span>？都不能，就停手。
+        </p>
+
+        <!-- 代码画布 04：数字员工网络 -->
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <div class="sketch-title">
+              <span class="sketch-id">SKETCH 04</span>
+              <span class="sketch-name">数字员工 · 我的一人协作网络</span>
+            </div>
+            <span class="sketch-sub">支持鼠标悬停高亮每个岗位</span>
+          </div>
+          <div class="sketch-frame">
+            <canvas id="cv-agents" data-sketch="agents" aria-label="以钟翔为中心、连接资料员、情报员、剪辑、配音、画面、周回顾、翻译、导演八个数字员工的动态协作网络"></canvas>
+          </div>
+          <div class="sketch-bar">
+            <p class="sketch-caption">蓝点是我派出去的任务，橙点是它们交付回来的草稿——最终核对和拍板必须我自己来做。</p>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="toggle" data-target="cv-agents" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+                <span class="btn-label">暂停</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-agents">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存 PNG</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-agents" data-seconds="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 6s</span>
+              </button>
+            </div>
+          </div>
+        </figure>
+      </section>
+
+      <!-- 04 用代码画图和视频 -->
+      <section id="code-art" class="reveal">
+        <span class="sec-num">04 / DRAW WITH CODE</span>
+        <h2>除了我的头像，页面里的插画和短片全部用代码现场画</h2>
+        <p>
+          我挺喜欢“用代码画画”这个思路：不靠买外部图库素材，而是把自己的真实经历——建筑立面、重庆山脊、76.8V 电芯、出海航线、数字员工和个人规矩——直接写成 6 段 Canvas 2D 算法。
+        </p>
+        <p>
+          更实用的是，每一幅画下面都带了<span class="chip">存 PNG</span>和<span class="chip">录视频</span>按钮。浏览器会直接用原生的 <span class="chip">MediaRecorder</span> 把画布录成 60fps 视频下载到本地，拿去做口播视频的过场、封面或动态配图，零版权隐患，而且风格完全统一。
+        </p>
+
+        <!-- 代码画布 05：粒子规矩 -->
+        <figure class="sketch-figure">
+          <div class="sketch-head">
+            <div class="sketch-title">
+              <span class="sketch-id">SKETCH 05</span>
+              <span class="sketch-name">几句话 · 粒子拼出的个人规矩</span>
+            </div>
+            <span class="sketch-sub">2,600 颗粒子自动轮播，鼠标划过会散开</span>
+          </div>
+          <div class="sketch-frame">
+            <canvas id="cv-words" data-sketch="words" aria-label="粒子动态拼出不骗人、先现金流、小闭环、先开始四句规矩，鼠标划过会散开再聚拢"></canvas>
+          </div>
+          <div class="sketch-bar">
+            <p class="sketch-caption">每 4.5 秒切换一句，把鼠标放进画布里搅一下试试。</p>
+            <div class="tool-group">
+              <button type="button" class="tool-btn" data-action="toggle" data-target="cv-words" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+                <span class="btn-label">暂停</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="regen" data-target="cv-words">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                <span class="btn-label">重置粒子</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="png" data-target="cv-words">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span class="btn-label">存 PNG</span>
+              </button>
+              <button type="button" class="tool-btn" data-action="video" data-target="cv-words" data-seconds="8">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg>
+                <span class="btn-label">录 8s</span>
+              </button>
+            </div>
+          </div>
+        </figure>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>画布</th>
+                <th>画法与算法</th>
+                <th>能用来干什么</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>00 立面与电流</td>
+                <td>随机种子生成高层楼层、窗格与尺寸标注，画完后粒子沿结构线走电流</td>
+                <td>个人简介片头、建筑转新能源的视频转场</td>
+              </tr>
+              <tr>
+                <td>01 山城山脊</td>
+                <td>三层叠加的分形噪声（FBM）逐层遮挡绘制等高山脊</td>
+                <td>重庆地域背景、口播视频章节隔页</td>
+              </tr>
+              <tr>
+                <td>02 76.8V 电芯</td>
+                <td>24 颗 3.2V 电芯蛇形串联与动态虚线汇流排</td>
+                <td>外贸科普短视频、电池结构讲解配图</td>
+              </tr>
+              <tr>
+                <td>03 出海航线</td>
+                <td>经纬点阵底图 + 贝塞尔拱线 + Haversine 真实大圆距离</td>
+                <td>市场推进复盘、巴基斯坦/印尼外贸日志封面</td>
+              </tr>
+              <tr>
+                <td>04 数字员工</td>
+                <td>星形力场节点 + 双向数据包 + 悬停高亮交互</td>
+                <td>AI 工作流分享、一人公司协作说明图</td>
+              </tr>
+              <tr>
+                <td>05 粒子规矩</td>
+                <td>离屏像素采样 + 弹簧物理回弹 + 鼠标斥力场</td>
+                <td>金句结尾画面、3–8 秒动态开场片头</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-tip">
+          <div class="note-tip-head">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span>导出说明</span>
+          </div>
+          <p>
+            录制视频在 Chrome / Edge 桌面端会自动优先导出 <span class="chip">MP4</span>，如浏览器暂不支持则自动回退为 <span class="chip">WebM</span>，可直接拖进剪映使用；系统开启“减少动态效果”时，画布默认停在构图最完整的一帧，需要时手动点“播放”即可。
+          </p>
+        </div>
+      </section>
+
+      <!-- 05 我的边界与规矩 -->
+      <section id="principles" class="reveal">
+        <span class="sec-num">05 / PRINCIPLES</span>
+        <h2>做事和做内容的几条底线</h2>
+        <p>
+          人到 39 岁重新起步，没有余地再去追虚头巴脑的概念。下面这四条是我写进自己 Obsidian 战略文件里、拿来约束每一次行动的规矩：
+        </p>
+
+        <div class="principles-grid">
+          <div class="p-card">
+            <div class="p-card-num">RULE 01</div>
+            <h3>真实，不骗人</h3>
+            <p>不包装成已经赚大钱的导师，也不编造没有证据的参数、认证和案例。做到哪一步，就只说哪一步。</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-num">RULE 02</div>
+            <h3>先现金流，再规模</h3>
+            <p>先验证客户真实需求和回款可能，再决定要不要加投入。不碰重资产、不盲目扩张。</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-num">RULE 03</div>
+            <h3>小闭环，不拖延</h3>
+            <p>容易陷入“再准备完美一点”，所以强制自己先发第一条、先问第一句、先跑通最小闭环。</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-num">RULE 04</div>
+            <h3>核心环节握在自己手里</h3>
+            <p>AI 可以帮我查资料、写草稿、画画面，但客户关系、关键规格核对和最终判断必须自己扛。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 联系我 -->
+      <section id="contact" class="reveal">
+        <span class="sec-num">06 / CONTACT</span>
+        <h2>如果你想聊聊，可以在这里找到我</h2>
+        <p>
+          如果你刚好在做两轮/三轮车新能源动力配套、海外市场渠道，或者也在用 AI 搭个人工作流、记录真实的转型过程，欢迎直接联系我。
+        </p>
+
+        <div class="contact-grid">
+          <div class="c-card">
+            <span class="c-card-tag">B2B / TRADE</span>
+            <h3>新能源外贸合作</h3>
+            <p>两三轮车锂电池、电机电控、后桥动力系统询盘与供应链对接。</p>
+            <div class="c-card-val">
+              <a class="c-link" href="mailto:zhongxiang322@gmail.com">zhongxiang322@gmail.com</a>
+              <button type="button" class="copy-btn" data-action="copy" data-copy="zhongxiang322@gmail.com" data-copy-label="邮箱" aria-label="复制邮箱地址">复制</button>
+            </div>
+          </div>
+          <div class="c-card">
+            <span class="c-card-tag">AI &amp; CODE</span>
+            <h3>AI 工作流交流</h3>
+            <p>Obsidian 第二大脑、多 Agent 分工、用代码做内容素材的实操同行。</p>
+            <div class="c-card-val">
+              <span>微信：zx322boy</span>
+              <button type="button" class="copy-btn" data-action="copy" data-copy="zx322boy" data-copy-label="微信号" aria-label="复制微信号">复制</button>
+            </div>
+          </div>
+          <div class="c-card">
+            <span class="c-card-tag">VIDEO LOG</span>
+            <h3>公开行动日志</h3>
+            <p>记录从零做外贸和学 AI 的真实卡点、试错与复盘。</p>
+            <div class="c-card-val">
+              <span>抖音：76389846851</span>
+              <button type="button" class="copy-btn" data-action="copy" data-copy="76389846851" data-copy-label="抖音号" aria-label="复制抖音号">复制</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 底部深牛皮纸收尾带 -->
+  <div class="end-band">
+    <div class="end-inner">
+      <div class="end-left">
+        <h3>关于这个网页</h3>
+        <p>
+          这个网站没有用任何付费模板或外部素材库，全部 HTML、CSS 和 6 套 Canvas 绘图算法都在本地仓库里。后续你可以随时往里面加新的行动日志、产品规格卡，或者再写新的代码画布。
+        </p>
+      </div>
+      <a class="end-card" href="#top">
+        <div>
+          <span class="end-card-kicker">BACK TO TOP</span>
+          <span class="end-card-title">回到顶部，再换一栋楼看看</span>
+        </div>
+        <span class="end-card-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 深色杂志页脚 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-cols">
+        <div>
+          <p class="footer-slogan">真实行动，慢慢积累，先把眼前这一步走稳。</p>
+          <p class="footer-desc">重庆 · 前建筑设计师 · 正在用 AI 和代码推进新能源外贸的长期主义者。</p>
+        </div>
+        <div class="footer-col">
+          <h4>栏目</h4>
+          <ul>
+            <li><a href="#about">01 我是谁</a></li>
+            <li><a href="#trade">02 新能源外贸</a></li>
+            <li><a href="#ai">03 AI 工作流</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>代码画布</h4>
+          <ul>
+            <li><a href="#top">00 立面与电流</a></li>
+            <li><a href="#code-art">04 画布实验室</a></li>
+            <li><a href="#principles">05 我的规矩</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul>
+            <li><a href="mailto:zhongxiang322@gmail.com">邮箱：zhongxiang322@gmail.com</a></li>
+            <li><a href="#contact">微信：zx322boy</a></li>
+            <li><a href="#contact">抖音：76389846851</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">zhongxiang</div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 钟翔 ZHONG XIANG</span>
+        <span>DRAWN WITH CODE · CHONGQING</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 无障碍状态提示条（导出 PNG/视频时播报） -->
+  <div id="live" role="status" aria-live="polite"></div>
+
+  <script src="./assets/js/sketches.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
