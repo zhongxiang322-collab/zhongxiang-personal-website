@@ -349,6 +349,189 @@
           </div>
         </figure>
 
+        <!-- AI 实战技巧笔记：7 条核心提示词与纠错心法 -->
+        <div class="ai-tips-block" id="ai-tips">
+          <div class="ai-tips-head">
+            <h3>日常用 AI 的 7 条实战技巧</h3>
+            <span class="ai-tips-source">NOTES · 整理自程序员鱼皮拆解「土豆姐」Lauren Tan 提示词方法论</span>
+          </div>
+          <p>
+            刷完鱼皮拆解 SpaceX Grok Bot 工程师“土豆姐”（Lauren Tan）刷屏全网的 7 条 AI 提示词后，我发现真正好用的方法从来不是背几千字复杂模板，而是<em class="hl">把目标对齐、把要求拉高、用实证验收、把多余规则删掉</em>。下面是我整理进自己日常外贸与写代码工作流的 7 条核心技巧，每条都可以直接点右侧按钮复制使用：
+          </p>
+
+          <div class="ai-tips-list">
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 01</span>
+                <span class="tip-tag">对齐目标</span>
+                <h4>动手前先让 AI 用自己的话复述目标</h4>
+              </div>
+              <p class="tip-desc">
+                用 AI 翻车，多数不是模型笨，而是你脑子里的前提没交代清。可以直接语音把零散想法倒给 AI，最后补一句让它复述你的目标与要解决的问题——一眼就能看出频道有没有对齐，省掉后面大量返工。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  Restate in your own words what you think my goals are and what the problem I'm trying to solve is.
+                  <span class="tip-prompt-zh">中文用法：请用你自己的话复述一遍，你认为我的目标是什么？我正在试图解决什么问题？</span>
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="Restate in your own words what you think my goals are and what the problem I'm trying to solve is." data-copy-label="TIP 01 提示词" aria-label="复制 TIP 01 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 02</span>
+                <span class="tip-tag">反向采访</span>
+                <h4>自己也说不清时，让 AI 每次只问一个问题来采访你</h4>
+              </div>
+              <p class="tip-desc">
+                当你想把一整套日常流程交给 AI，却说不清自己靠直觉总结的隐性经验时，别硬写长文档。让 AI 围绕“怎么做决策、信息从哪来、怎么验收、何时必须停下求助”逐轮追问（类似 <span class="chip">/grill-me</span>），每题附带推荐选项，十来分钟就能把模糊想法理清。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  先别急着动手。请每次只问我 1 个关键问题，围绕决策方式、信息来源、验收标准和必须停下来向我确认的边界，帮我理清这个任务，并给每个问题附上你的推荐答案。
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="先别急着动手。请每次只问我 1 个关键问题，围绕决策方式、信息来源、验收标准和必须停下来向我确认的边界，帮我理清这个任务，并给每个问题附上你的推荐答案。" data-copy-label="TIP 02 提示词" aria-label="复制 TIP 02 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 03</span>
+                <span class="tip-tag">说人话同步</span>
+                <h4>多任务并行时，让 AI 去掉黑话给“一眼能拍板”的摘要</h4>
+              </div>
+              <p class="tip-desc">
+                同时开多个 AI 窗口跑外贸调研、写代码和剪视频，切回来根本没耐心看长篇术语。用土豆姐的 <span class="chip">/bro</span> 思路，强制 AI 像正常人聊天一样同步进展，只给足够做决定的精简背景（Exec Summary）。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  Restate your last message. Stop using jargon and speak coherently. Catch me up on everything since my last message, and if there are any action items for me, give me just enough context (exec summary) to make a call.
+                  <span class="tip-prompt-zh">中文用法：别用专业黑话，像正常人聊天一样把上次之后的进展同步给我；如果有需要我拍板的事项，只给够我做决定的精简背景。</span>
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="Restate your last message. Stop using jargon and speak coherently. Catch me up on everything since my last message, and if there are any action items for me, give me just enough context (exec summary) to make a call." data-copy-label="TIP 03 提示词" aria-label="复制 TIP 03 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 04</span>
+                <span class="tip-tag">打开想象力</span>
+                <h4>词穷时直接摊牌，先向 AI 学专业术语再重写需求</h4>
+              </div>
+              <p class="tip-desc">
+                “你只能问出你想象得到的东西。”在不熟悉的领域卡壳时，别自己憋口语描述，先向 AI 借行业黑话——比如把“打击感太软”换成<span class="chip">顿帧 hitstop</span>，把“点赞卡顿”换成<span class="chip">乐观更新 optimistic UI</span>，瞬间就能调出成熟方案（对应 <span class="chip">/reframe</span> 思路）。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  I lack the vocabulary to describe what I want. Please teach me the precise domain terms for what I'm trying to achieve, then rewrite my rough idea into a clear, actionable specification.
+                  <span class="tip-prompt-zh">中文用法：我缺乏描述想要效果的专业词汇。请先教我这个领域准确的专业术语，再帮我把这段模糊想法重写成清晰可执行的需求。</span>
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="I lack the vocabulary to describe what I want. Please teach me the precise domain terms for what I'm trying to achieve, then rewrite my rough idea into a clear, actionable specification." data-copy-label="TIP 04 提示词" aria-label="复制 TIP 04 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 05</span>
+                <span class="tip-tag">放大目标</span>
+                <h4>敢于“痴人说梦”提 120 分要求，聚焦单点往深处打磨</h4>
+              </div>
+              <p class="tip-desc">
+                要 80 分往往只交 70 分，敢提 120 分（例如“把速度提 100 倍、删掉一半冗余代码且保留全部功能”）反而能逼出底层好解法。修 Bug 别让 AI 打临时补丁，否则后续 AI 会把凑合代码当标准复制到满仓库。同时每次只聚焦一个核心模块往深挖（<span class="chip">/sharpen</span>），不要一次摊大饼塞十个任务。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  不要用最少改动打临时补丁。请聚焦当前这一个核心模块，以 10 倍效率、精简一半冗余为目标，从根本上给出最优重构方案；如果存在硬约束，明确指出卡点并给出替代路径。
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="不要用最少改动打临时补丁。请聚焦当前这一个核心模块，以 10 倍效率、精简一半冗余为目标，从根本上给出最优重构方案；如果存在硬约束，明确指出卡点并给出替代路径。" data-copy-label="TIP 05 提示词" aria-label="复制 TIP 05 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 06</span>
+                <span class="tip-tag">减少干预</span>
+                <h4>只给目标（Goal），别手把手塞满步骤（Process）</h4>
+              </div>
+              <p class="tip-desc">
+                模型和工具进化极快，人类 90% 的旧经验硬塞进去反而会捆住 AI 的手脚。鱼皮实测复刻网页版编辑器时，堆满步骤的长提示词反而写烂翻车，而只讲清最终目标与可用工具的 5 行短提示词却让 AI 主动规划、一次跑通。把精力留给“配合必要权限”和“最终审核验收”。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  我的最终目标是【填写你要的结果与验收标准】。我不限定具体实现步骤，请先自主调研并制定简洁方案，遇到需要账号、密钥或关键取舍时再向我确认。
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="我的最终目标是【填写你要的结果与验收标准】。我不限定具体实现步骤，请先自主调研并制定简洁方案，遇到需要账号、密钥或关键取舍时再向我确认。" data-copy-label="TIP 06 提示词" aria-label="复制 TIP 06 提示词">复制</button>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-card-top">
+                <span class="tip-num">TIP 07</span>
+                <span class="tip-tag">实证验收</span>
+                <h4>不听“我修好了”，强制拿出“傻子都能看懂”的证据</h4>
+              </div>
+              <p class="tip-desc">
+                敢放手的前提是严验收：查资料必须附原始出处，写代码或做页面必须真跑起来，给出录屏、截图、测试日志或性能基线对比。土豆姐团队靠这套实证机制单月合并上万 PR，还把冷启动耗时降了 31%、长对话打字延迟降了 61%。
+              </p>
+              <div class="tip-prompt">
+                <div class="tip-prompt-text">
+                  不要只口头告诉我“已完成/已修复”。请把能证明改动真实生效的直接证据展示给我：包括实际运行结果、关键截图/录屏、前后数据对比或原始资料来源。
+                </div>
+                <button type="button" class="copy-btn" data-action="copy" data-copy="不要只口头告诉我“已完成/已修复”。请把能证明改动真实生效的直接证据展示给我：包括实际运行结果、关键截图/录屏、前后数据对比或原始资料来源。" data-copy-label="TIP 07 提示词" aria-label="复制 TIP 07 提示词">复制</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- 进阶工程心法：规则大扫除与纠错倒金字塔 -->
+          <div class="pyramid-box">
+            <div class="pyramid-head">
+              <strong>进阶心法 · 规则大扫除与「纠正 Agent 倒金字塔」</strong>
+              <span>ROI · 从高到低</span>
+            </div>
+            <p class="tip-desc">
+              大模型的注意力预算有限。社区实测规则文件 50 行时 AI 遵循率高达 94%，堆到 400 行会暴跌到 71%；有开发者做完“规则大扫除”后，Token 省了 43%、任务提速 30%。新手最好从零裸跑（<span class="chip">start with nothing</span>），观察 AI 在哪儿反复踩坑，再按下面投入产出比从高到低逐层把坑填死：
+            </p>
+            <div class="pyramid-tiers">
+              <div class="pyramid-tier is-top">
+                <span class="pyramid-rank">TIER 01</span>
+                <span class="pyramid-name">改代码架构</span>
+                <span class="pyramid-note">最高效：从源头消除歧义与脆弱设计，让 AI 想写错都难。</span>
+              </div>
+              <div class="pyramid-tier is-top">
+                <span class="pyramid-rank">TIER 02</span>
+                <span class="pyramid-name">自动检查门禁</span>
+                <span class="pyramid-note">把口头叮嘱转成类型校验、Lint、单元测试或交付前自动检查脚本，100% 稳定拦截。</span>
+              </div>
+              <div class="pyramid-tier">
+                <span class="pyramid-rank">TIER 03</span>
+                <span class="pyramid-name">实证验证闭环</span>
+                <span class="pyramid-note">配浏览器自检、视觉截图、性能基线对比，让 AI 自己查验再交付。</span>
+              </div>
+              <div class="pyramid-tier">
+                <span class="pyramid-rank">TIER 04</span>
+                <span class="pyramid-name">纯文字规则文档</span>
+                <span class="pyramid-note">AGENTS.md / Cursor Rules 排倒数第二：定期清理，没效果的废话一律删掉。</span>
+              </div>
+              <div class="pyramid-tier">
+                <span class="pyramid-rank">TIER 05</span>
+                <span class="pyramid-name">人工逐行审代码</span>
+                <span class="pyramid-note">投入产出比垫底：把人的精力留给目标定义、关键取舍和最终结果验收。</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="note-tip">
+            <div class="note-tip-head">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <span>一句话收尾</span>
+            </div>
+            <p>
+              模型迭代太快，今天费心攒的长篇规则，过两个月就可能变成包袱。与其到处囤用不上的提示词模板，不如把精力花在<strong>想清目标、搭好验收标准，然后大胆放手让 AI 干活</strong>。
+            </p>
+          </div>
+        </div>
+
         <!-- 交互式学习专题入口：AI 智能体实战图文动画课 -->
         <a class="end-card" href="./guides/ai-agent-mastery/" style="margin-top: 22px;">
           <div>
