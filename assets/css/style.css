@@ -995,6 +995,54 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--ink-soft);
 }
 
+/* AI 万能开场提示词卡片 */
+.prompt-card {
+  margin: 28px 0 28px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--blue);
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(27, 31, 29, 0.05);
+}
+.prompt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.prompt-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.prompt-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--blue);
+}
+.prompt-title strong {
+  font-size: 15px;
+  color: var(--ink);
+}
+.prompt-body {
+  margin: 0;
+  padding: 18px 20px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: transparent;
+}
+
 /* 原则双列卡片 */
 .principles-grid {
   display: grid;

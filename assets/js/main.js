@@ -174,12 +174,13 @@
     if (!btn) return;
     const act = btn.dataset.action;
     if (act === 'copy') {
-      const text = btn.dataset.copy || '';
+      const targetEl = btn.dataset.copyTarget ? document.getElementById(btn.dataset.copyTarget) : null;
+      const text = targetEl ? targetEl.textContent.trim() : (btn.dataset.copy || '');
       const label = btn.dataset.copyLabel || '内容';
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => announce(`已复制${label}：${text}`)).catch(() => announce(`${label}：${text}`));
+        navigator.clipboard.writeText(text).then(() => announce(`已复制${label}`)).catch(() => announce(`已准备${label}`));
       } else {
-        announce(`${label}：${text}`);
+        announce(`已准备${label}`);
       }
       return;
     }
