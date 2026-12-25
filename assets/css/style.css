@@ -995,8 +995,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--ink-soft);
 }
 
-/* AI 万能开场提示词卡片 */
+/* AI 提示词卡片 */
 .prompt-card {
+  scroll-margin-top: 86px;
   margin: 28px 0 28px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.82);
@@ -1451,4 +1452,14 @@ html.cursor-hot .cursor-dot {
   }
   .sketch-frame { aspect-ratio: 4 / 3; }
   .tool-btn { min-height: 40px; padding: 8px 14px; }
+  .prompt-head .tool-btn { min-height: 44px; }
+}
+
+@media (max-width: 480px) {
+  .prompt-title {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .prompt-head { padding: 10px 12px; }
+  .prompt-body { padding: 14px; line-height: 1.75; }
 }
